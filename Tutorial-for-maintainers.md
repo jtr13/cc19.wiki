@@ -1,0 +1,1 @@
+This tutorial will cover how maintainers should examine all the pull requests and merge them to the master branch. 
