@@ -1,6 +1,7 @@
 **TODO**
 1. Write the thorough details in 2.1. 
 2. Step 2.2 is meaningless if `yml` is not changed. 
+3. Put library into DESCRIPTION
 
 ---
 
