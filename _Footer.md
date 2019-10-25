@@ -23,6 +23,13 @@ Here is a quick check list. Refer to the class website for thorough details.
 
 Navigate to `check` tab of a pull request. You see a green check mark if the rmd file in the request is compatible with the class website. Note that it may take a while for this automatic checking process. 
 
+<p align="center">
+<img src="https://github.com/Yingyu-Cao/cc19/blob/master/Check-format.png" width="480">
+</p>
+<p align="center">
+<img src="https://github.com/Yingyu-Cao/cc19/blob/master/check-travis-2.png" width="480">
+</p>
+
 ### 2.3 Response
 
 You will either merge a pull request or request a change.
@@ -30,6 +37,14 @@ You will either merge a pull request or request a change.
 #### 2.3.1 Request a change
 
 If there is any requirement that a request does not meet, request a change and add reasons why the pull request cannot be merged. 
+
+<p align="center">
+<img src="https://github.com/Yingyu-Cao/cc19/blob/master/request_change-lines.png" width="480">
+<img src="https://github.com/Yingyu-Cao/cc19/blob/master/request_change-files.png" width="480">
+</p>
+<p align="center">
+<img src="https://github.com/Yingyu-Cao/cc19/blob/master/request_change-submit%20review.png" width="480">
+</p>
 
 #### 2.3.2 Merge the request
 
