@@ -1,1 +1,69 @@
-This tutorial will cover how maintainers should examine all the pull requests and merge them to the master branch. 
+**TODO**
+1. Write the thorough details in 2.1. 
+2. Step 2.2 is meaningless if `yml` is not changed. 
+
+---
+
+This tutorial describes the entire workflow of pull request management. Students create pull requests with their projects from their branches and our job is to merge them to the master branch if all requirements are met or request changes otherwise. Refer to the submission instructions on the class website for more information regarding the Bookdown structure.
+
+There are two main steps before any pull request is merged into the master branch.
+
+## 1. Tagging and assigning
+
+CC1 and CC2 will be responsible for this part. 
+
+When each pull request comes in, it will be tagged with two labels: type label and content label, which is the same as the [Google Sheet on Courseworks](https://courseworks2.columbia.edu/courses/86100/modules/items/755139). A maintainer will be assigned (referred to as `assignee` in step 2), and he/she will be responsible for checking whether all requirements are met.  
+
+## 2. Requirement checking and request handling 
+
+There are certain checks that a pull request needs to pass before it can be merged into the master branch.
+
+### 2.1 Submission requirements
+Here is a quick check list. Refer to the class website for thorough details.
+1. There must be exactly 1 `#` on the project name line (i.e. first line).
+2. The second line must be blank (the content starts from the third line).
+3. Additional resources must be in `resources/`.
+4. There must be no other files in the pull request.
+
+### 2.2 Travis Checklist
+
+Navigate to `check` tab of a pull request. You see a green check mark if the `rmd` file in the request is compatible with the class website. Note that it may take a while for this automatic checking process. 
+
+<p align="center">
+<img src="https://github.com/Yingyu-Cao/cc19/blob/master/check-1-travis.png" width="480">
+</p>
+<p align="center">
+<img src="https://github.com/Yingyu-Cao/cc19/blob/master/check-travis-2.png" width="480">
+</p>
+
+### 2.3 Response
+
+You will either merge a pull request or request a change.
+
+#### 2.3.1 Request a change
+
+If there is any requirement that a request does not meet, request a change and add reasons why the pull request cannot be merged. 
+
+<p align="center">
+<img src="https://github.com/Yingyu-Cao/cc19/blob/master/Check-1-format.png" width="480">
+</p>
+<p align="center">
+<img src="https://github.com/Yingyu-Cao/cc19/blob/master/request_change-2-lines.png" width="480">
+<img src="https://github.com/Yingyu-Cao/cc19/blob/master/request_change-2-files.png" width="480">
+</p>
+<p align="center">
+<img src="https://github.com/Yingyu-Cao/cc19/blob/master/request_change-3-submit%20review.png" width="480">
+</p>
+
+#### 2.3.2 Merge the request
+
+1. If everything looks good (yay), merge the request. 
+
+2. In `_bookdown.yml`, add the name of the rmd file in the branch under `rmd_files`. Try your best to put the file name under the right tag. The class website should now be updated and show the content from the rmd file you just added to `_bookdown.yml`. 
+
+3. Go to [the website](https://jtr13.github.io/cc19/) to see if it's working, You have to clear cache before refreshing the website page to see this. If anything goes wrong, revert the merge and repeat step 2.3.1. 
+
+## 3. Merge Chapters
+
+There may only be less than 10 lines in some submissions as they link their contributions to outside source, and these chapters should be merged together. 
+
