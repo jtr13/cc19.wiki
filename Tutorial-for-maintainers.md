@@ -55,6 +55,8 @@ If there is any requirement that a request does not meet, request a change and a
 <img src="https://github.com/Yingyu-Cao/cc19/blob/master/request_change-3-submit%20review.png" width="480">
 </p>
 
+Then, add a `bug` label to this pull request. 
+
 #### 2.3.2 Merge the request
 
 1. If everything looks good (yay), merge the request. 
