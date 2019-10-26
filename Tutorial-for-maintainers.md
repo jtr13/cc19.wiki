@@ -27,6 +27,9 @@ There are certain checks that a pull request needs to pass before it can be merg
 
 ### 2.1 Submission requirements
 
+#### 2.1.0 Branch name
+A pull request must not be from a master branch of students' fork. If it is, let contributors know that they need to create a new branch. You can direct them to this [link](https://edav.info/github.html#fixing-mistakes) which explains what to do if you forgot to branch.
+
 #### 2.1.1 `.Rmd` File Format
 1. The `.Rmd` filenames in the project repo are words only and joined with underscores, i.e. Do not include whitespace in the name.
 2. The `.Rmd` files must not contain the YAML header (the section at the top of the `.Rmd` that includes name, title, date, output, etc.) including the --- line.
@@ -57,6 +60,8 @@ If there is any requirement that a request does not meet, request a change and a
 </p>
 
 Then, add a `bug` label to this pull request. 
+
+Your job for this pull request is done for now. Once contributors fix their requests, repeat the checking in 2.1 again on updated requests.
 
 #### 2.2.2 Ready to Merge(?)
 
