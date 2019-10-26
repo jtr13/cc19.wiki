@@ -7,9 +7,9 @@ For info about 2 and 3, please refer to the [latest closed request](https://gith
 
 ---
 
-This tutorial describes the entire workflow of pull request management. Students create pull requests with their projects from their branches and our job is to merge them to the master branch if all requirements are met or request changes otherwise. Refer to the submission instructions on the class website for more information regarding the Bookdown structure.
+This tutorial describes the entire workflow of pull request management. Students create pull requests from their branches. Our job is to merge them to the master branch if all requirements are met or request changes otherwise. Refer to the submission instructions on the class website for more information regarding the Bookdown structure.
 
-There are two main steps before any pull request is merged into the master branch.
+There are two main steps before any pull request can be merged into the master branch.
 
 ## 1. Tagging and assigning
 
@@ -23,7 +23,7 @@ When each pull request comes in, it will be tagged with two labels: type label a
 
 **CC8, CC9, and CC10 are responsible for this part.** 
 
-There are certain checks that a pull request needs to pass before it can be merged into the master branch.
+There are certain checks that a pull request needs to pass before it can be merged into the master branch. When you are assigned a pull request, work on that pull request by following the steps below.
 
 ### 2.1 Submission requirements
 
