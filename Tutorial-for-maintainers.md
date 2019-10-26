@@ -28,7 +28,7 @@ There are certain checks that a pull request needs to pass before it can be merg
 ### 2.1 Submission requirements
 
 #### 2.1.0 Branch name
-A pull request must not be from a master branch of students' fork. If it is, let contributors know that they need to create a new branch. You can direct them to this [link](https://edav.info/github.html#fixing-mistakes) which explains what to do if you forgot to branch.
+A pull request must not be from a master branch of contributors' fork. If it is, let contributors know that they need to create a new branch. You can direct them to this [link](https://edav.info/github.html#fixing-mistakes) which explains what to do if you forgot to branch.
 
 #### 2.1.1 `.Rmd` File Format
 1. The `.Rmd` filenames in the project repo are words only and joined with underscores, i.e. Do not include whitespace in the name.
