@@ -1,7 +1,7 @@
 **TODO**
 1. Write the thorough details in 2.1. 
-2. Step 2.2 is meaningless if `yml` is not changed. 
-3. Put library into `DESCRIPTION` and `.travis.yml`. 
+2. Step 2.2 is meaningless if `yml` is not changed.  Done
+3. Put library into `DESCRIPTION` and `.travis.yml`.  Done
 
 For info about 2 and 3, please refer to the [latest closed request](https://github.com/jtr13/cc19/pull/20). 
 
@@ -28,22 +28,11 @@ Here is a quick check list. Refer to the class website for thorough details.
 3. Additional resources must be in `resources/`.
 4. There must be no other files in the pull request.
 
-### 2.2 Travis Checklist
-
-Navigate to `check` tab of a pull request. You see a green check mark if the `rmd` file in the request is compatible with the class website. Note that it may take a while for this automatic checking process. 
-
-<p align="center">
-<img src="https://github.com/Yingyu-Cao/cc19/blob/master/check-1-travis.png" width="480">
-</p>
-<p align="center">
-<img src="https://github.com/Yingyu-Cao/cc19/blob/master/check-travis-2.png" width="480">
-</p>
-
-### 2.3 Response
+### 2.2 Response
 
 You will either merge a pull request or request a change.
 
-#### 2.3.1 Request a change
+#### 2.2.1 Request a change
 
 If there is any requirement that a request does not meet, request a change and add reasons why the pull request cannot be merged. 
 
@@ -60,13 +49,60 @@ If there is any requirement that a request does not meet, request a change and a
 
 Then, add a `bug` label to this pull request. 
 
-#### 2.3.2 Merge the request
+### 2.2.2 Ready to Merge
 
-1. If everything looks good (yay), merge the request. 
+If everything looks good (yay), the uploader's work finishes. For maintainers, **before merging, there're two more things needs to be done.**
 
-2. In `_bookdown.yml`, add the name of the rmd file in the branch under `rmd_files`. Try your best to put the file name under the right tag. The class website should now be updated and show the content from the rmd file you just added to `_bookdown.yml`. 
+### 2.3 Add Packages and the Rmd into Yml
 
-3. Go to [the website](https://jtr13.github.io/cc19/) to see if it's working, You have to clear cache before refreshing the website page to see this. If anything goes wrong, revert the merge and repeat step 2.3.1. 
+Following steps will make the bookdown built successfully. 
+1. In `_bookdown.yml`, add the name of the rmd file in the branch under `rmd_files`. Try your best to put the file name under the right tag. The class website should now be updated and show the content from the rmd file you just added to `_bookdown.yml`.
+<p align="center">
+<img src="https://github.com/Yingyu-Cao/cc19/blob/master/1-branch.png" width="480">
+</p>
+<p align="center">
+<img src="https://github.com/Yingyu-Cao/cc19/blob/master/2-branch.png" width="480">
+</p>
+<p align="center">
+<img src="https://github.com/Yingyu-Cao/cc19/blob/master/3-branch.png" width="480">
+</p>
+<p align="center">
+<img src="https://github.com/Yingyu-Cao/cc19/blob/master/4-yml.png" width="480">
+</p>
+
+2. In `.travis.yml`, add the package name in the rmd file in the branch under `r_github_packages`.
+<p align="center">
+<img src="https://github.com/Yingyu-Cao/cc19/blob/master/5-travis.png" width="480">
+</p>
+<p align="center">
+<img src="https://github.com/Yingyu-Cao/cc19/blob/master/6-travis.png" width="480">
+</p>
+
+3. In `DESCRIPTION`, add the package name in the rmd file in the branch under `Imports`.
+<p align="center">
+<img src="https://github.com/Yingyu-Cao/cc19/blob/master/7-Descr.png" width="480">
+</p>
+<p align="center">
+<img src="https://github.com/Yingyu-Cao/cc19/blob/master/8-Descr.png" width="480">
+</p>
+
+### 2.4 Travis Checklist
+
+Navigate to `check` tab of a pull request. You see a green check mark if the `rmd` file in the request is compatible with the class website. Note that it may take a while for this automatic checking process. 
+
+<p align="center">
+<img src="https://github.com/Yingyu-Cao/cc19/blob/master/check-1-travis.png" width="480">
+</p>
+<p align="center">
+<img src="https://github.com/Yingyu-Cao/cc19/blob/master/check-travis-2.png" width="480">
+</p>
+
+
+### 2.5 Merge the request
+
+1. Merge the request. 
+
+2. Go to [the website](https://jtr13.github.io/cc19/) to see if it's working, You have to clear cache before refreshing the website page to see this. If anything goes wrong, revert the merge and repeat step 2.3.1. 
 
 ## 3. Merge Chapters
 
