@@ -39,14 +39,14 @@ You will either merge a pull request or request a change.
 If there is any requirement that a request does not meet, request a change and add reasons why the pull request cannot be merged. 
 
 <p align="center">
-<img src="https://github.com/Yingyu-Cao/cc19/blob/master/Check-1-format.png" width="480">
+<img src="https://github.com/Yingyu-Cao/cc19/blob/master/pictures/01-Check_format.png" width="480">
 </p>
 <p align="center">
-<img src="https://github.com/Yingyu-Cao/cc19/blob/master/request_change-2-lines.png" width="480">
-<img src="https://github.com/Yingyu-Cao/cc19/blob/master/request_change-2-files.png" width="480">
+<img src="https://github.com/Yingyu-Cao/cc19/blob/master/pictures/02-request_change-lines.png" width="480">
+<img src="https://github.com/Yingyu-Cao/cc19/blob/master/pictures/03-request_change-files.png" width="480">
 </p>
 <p align="center">
-<img src="https://github.com/Yingyu-Cao/cc19/blob/master/request_change-3-submit%20review.png" width="480">
+<img src="https://github.com/Yingyu-Cao/cc19/blob/master/pictures/04-request_change-submit review.png" width="480">
 </p>
 
 Then, add a `bug` label to this pull request. 
@@ -58,32 +58,29 @@ Your job for this pull request is done for now. Once contributors fix their requ
 To let bookdown render successfully, we need to put that `Rmd` file into `_bookdown.yml`. 
 1. In `_bookdown.yml`, add the name of the `Rmd` file in the branch under `rmd_files`. Try your best to put the file name under the right tag. The class website should now be updated and show the content from the rmd file you just added to `_bookdown.yml`.
 <p align="center">
-<img src="https://github.com/Yingyu-Cao/cc19/blob/master/1-branch.png" width="480">
+<img src="https://github.com/Yingyu-Cao/cc19/blob/master/pictures/05-branch.png" width="480">
 </p>
 <p align="center">
-<img src="https://github.com/Yingyu-Cao/cc19/blob/master/2-branch.png" width="480">
+<img src="https://github.com/Yingyu-Cao/cc19/blob/master/pictures/06-branch.png" width="480">
 </p>
 <p align="center">
-<img src="https://github.com/Yingyu-Cao/cc19/blob/master/3-branch.png" width="480">
-</p>
-<p align="center">
-<img src="https://github.com/Yingyu-Cao/cc19/blob/master/4-yml.png" width="480">
+<img src="https://github.com/Yingyu-Cao/cc19/blob/master/pictures/07-yml.png" width="480">
 </p>
 
 2. If the project includes any packages that can be only installed by `devtools::install_github()`, such as `ucidata`. Go to `.travis.yml`, add the package name in the rmd file in the branch under `r_github_packages`.
 <p align="center">
-<img src="https://github.com/Yingyu-Cao/cc19/blob/master/5-travis.png" width="480">
+<img src="https://github.com/Yingyu-Cao/cc19/blob/master/pictures/08-travis.png" width="480">
 </p>
 <p align="center">
-<img src="https://github.com/Yingyu-Cao/cc19/blob/master/6-travis.png" width="480">
+<img src="https://github.com/Yingyu-Cao/cc19/blob/master/pictures/09-travis.png" width="480">
 </p>
 
 3. If the project includes any packages that can be installed by `install.packages()`, such as `tidyverse`. Go to `DESCRIPTION`, add the package name in the branch under `Imports`.
 <p align="center">
-<img src="https://github.com/Yingyu-Cao/cc19/blob/master/7-Descr.png" width="480">
+<img src="https://github.com/Yingyu-Cao/cc19/blob/master/pictures/10-Descr.png" width="480">
 </p>
 <p align="center">
-<img src="https://github.com/Yingyu-Cao/cc19/blob/master/8-Descr.png" width="480">
+<img src="https://github.com/Yingyu-Cao/cc19/blob/master/pictures/11-Descr.png" width="480">
 </p>
 
 ### 2.4 Travis Checklist
@@ -91,10 +88,10 @@ To let bookdown render successfully, we need to put that `Rmd` file into `_bookd
 Navigate to `check` tab of a pull request. You see a green check mark if the `rmd` file in the request is compatible with the class website. Note that it may take a while for this automatic checking process. 
 
 <p align="center">
-<img src="https://github.com/Yingyu-Cao/cc19/blob/master/check-1-travis.png" width="480">
+<img src="https://github.com/Yingyu-Cao/cc19/blob/master/pictures/12-check-travis.png" width="480">
 </p>
 <p align="center">
-<img src="https://github.com/Yingyu-Cao/cc19/blob/master/check-travis-2.png" width="480">
+<img src="https://github.com/Yingyu-Cao/cc19/blob/master/pictures/13-check-travis.png" width="480">
 </p>
 
 
