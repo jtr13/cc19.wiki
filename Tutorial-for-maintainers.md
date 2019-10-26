@@ -1,7 +1,9 @@
 **TODO**
 1. Write the thorough details in 2.1. 
 2. Step 2.2 is meaningless if `yml` is not changed. 
-3. Put library into DESCRIPTION
+3. Put library into `DESCRIPTION` and `.travis.yml`. 
+
+For info about 2 and 3, please refer to the [latest closed request](https://github.com/jtr13/cc19/pull/20). 
 
 ---
 
