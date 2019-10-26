@@ -28,6 +28,16 @@ Here is a quick check list. Refer to the class website for thorough details.
 3. Additional resources must be in `resources/`.
 4. There must be no other files in the pull request.
 
+#### 2.1.1 `.Rmd` File Format
+1. The `.Rmd` filenames in the project repo are words only and joined with underscores, i.e. Do not include whitespace in the name.
+2. The `.Rmd` files must not contain the YAML header (the section at the top of the `.Rmd` that includes name, title, date, output, etc.) including the --- line.
+3. The first line starts with a single hashtag (#) followed by a project name (this does not have to be exact same as the project folder name and may include white space). No single # headers are used anywhere else in the document (multiple hashtag headers (e.g. ##, ###) are fine).
+4. The second line in `.Rmd` files must be a blank line.
+
+#### 2.1.2 Files in Directory
+1. There must not be any `html` files in the root and any subdirectories.
+2. Additional resources are in `resources/<project_name>/` only.
+
 ### 2.2 Response
 
 You will either merge a pull request or request a change.
