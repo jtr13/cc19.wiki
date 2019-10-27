@@ -1,4 +1,4 @@
-This tutorial describes the entire workflow of pull request management. Students create pull requests from their branches. Our job is to merge them to the master branch if all requirements are met or request changes otherwise. Refer to the submission instructions on the class website for more information regarding the Bookdown structure.
+This tutorial describes the entire workflow of pull request management. Students create pull requests from their branches. Our job is to merge them to the master branch if all requirements are met or request changes otherwise. Refer to the [submission instructions on the class website](https://jtr13.github.io/cc19/){target="_blank"} for more information regarding the Bookdown structure.
 
 ## 1. Tagging and assigning
 
