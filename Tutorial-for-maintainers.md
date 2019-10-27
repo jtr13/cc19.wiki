@@ -107,3 +107,5 @@ Navigate to `check` tab of a pull request. You see a green check mark if the `rm
 
 There may only be less than 10 lines in some submissions as they link their contributions to outside source, and these chapters should be merged together. 
 
+4. Examples
+A standard operation: [#29](https://github.com/jtr13/cc19/pull/29). 
