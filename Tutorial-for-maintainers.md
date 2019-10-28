@@ -1,3 +1,7 @@
+TODO: 
+1. Travis check details add graphs
+---
+
 This tutorial describes the entire workflow of pull request management. Students create pull requests from their branches. Our job is to merge them to the master branch if all requirements are met or request changes otherwise. Refer to the submission instructions on the class website for more information regarding the Bookdown structure.
 
 ## 1. Tagging and assigning
@@ -99,8 +103,7 @@ Navigate to `check` tab of a pull request. You see a green check mark if the `rm
 
 1. Merge the request. 
 
-2. Go to [the website](https://jtr13.github.io/cc19/) to see if it's working, You have to clear cache before refreshing the website page to see this. If anything goes wrong, revert the merge and repeat step 2.3.1. 
-
+2. Go to [the website](https://jtr13.github.io/cc19/) to see if it's working. Travis needs to rebuild the book after a pull request is merged. Check [here](https://travis-ci.com/jtr13/cc19/) to see the progress. You have to clear cache before refreshing the website page to see this. If anything goes wrong, revert the merge and repeat step 2.3.1. 
 3. Comment under that pull request to congratulate them on successfully being merged. 
 
 ## 3. Merge Chapters
