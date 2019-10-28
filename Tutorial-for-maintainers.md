@@ -49,7 +49,7 @@ If there is any requirement that a request does not meet, request a change and a
 <img src="https://github.com/Yingyu-Cao/cc19/blob/master/pictures/04-request_change-submit review.png" width="480">
 </p>
 
-Then, add a `bug` label to this pull request. 
+Then, add a `changes requested` label to this pull request. 
 
 Your job for this pull request is done for now. Once contributors fix their requests, repeat the checking in 2.1 again on updated requests.
 
