@@ -34,6 +34,7 @@ A pull request must not be from a master branch of contributors' fork. If it is,
 #### 2.1.2 Files in Directory
 1. They should not submit a `.html` version of their project. 
 2. Additional resources are in `resources/<project_name>/` only.
+3. Remind contributors of a possibility of path change in their `.rmd` files when `resources/<project_name>/` is created.
 
 ### 2.2 Response
 
