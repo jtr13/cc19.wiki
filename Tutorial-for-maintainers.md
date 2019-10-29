@@ -29,6 +29,7 @@ A pull request must not be from a master branch of contributors' fork. If it is,
 3. The `.Rmd` files must not contain the YAML header (the section at the top of the `.Rmd` that includes name, title, date, output, etc.) including the --- line.
 4. The first line starts with a single hashtag (#) followed by a project name (this does not have to be exact same as the project folder name and may include white space). There should be a whitespace after the hashtag, otherwise it will not be rendered as header. No single # headers are used anywhere else in the document (multiple hashtag headers (e.g. ##, ###) are fine).
 5. The second line must be a blank line.
+6. if they have a `setup` chunk, the label `setup` must be removed. 
 
 #### 2.1.2 Files in Directory
 1. They should not submit a `.html` version of their project. 
