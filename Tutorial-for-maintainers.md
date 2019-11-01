@@ -61,8 +61,6 @@ Your job for this pull request is done for now. Once contributors fix their requ
 
 ### 2.3 Put the `Rmd` file into `yml`
 
-**If you're a new maintainer, do not proceed without a green light from Tian, Bo or Yingyu.**
-
 When you are satisfied that all the files in the pull request are in the proper format, you will make some changes to bookdown files on the branch of the pull request, and then merge the pull request, as described below. Do not make these changes to the master branch, because they will cause the book to fail to render.
 
 To let bookdown render successfully, we need to put that `Rmd` file into `_bookdown.yml`. 
@@ -106,6 +104,8 @@ Navigate to `check` tab of a pull request. You see a green check mark if the `rm
 
 
 ### 2.5 Merge the request
+
+0. Request review of Bo (CC8)/ Yingyu (CC9)/ Tian (CC10). 
 
 1. Merge the request. 
 
