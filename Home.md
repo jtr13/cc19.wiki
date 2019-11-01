@@ -9,3 +9,7 @@ Packages that can be installed using install.packages:
 - ggplot2
 - vcd
 - gridExtra
+- RColorBrewer
+- rgdal
+- leaflet
+- tmap
