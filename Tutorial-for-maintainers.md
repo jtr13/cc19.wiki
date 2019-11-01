@@ -61,6 +61,10 @@ Your job for this pull request is done for now. Once contributors fix their requ
 
 ### 2.3 Put the `Rmd` file into `yml`
 
+**If you're a new maintainer, do not proceed without a green light from Tian, Bo or Yingyu.**
+
+When you are satisfied that all the files in the pull request are in the proper format, you will make some changes to bookdown files on the branch of the pull request, and then merge the pull request, as described below. Do not make these changes to the master branch, because they will cause the book to fail to render.
+
 To let bookdown render successfully, we need to put that `Rmd` file into `_bookdown.yml`. 
 1. In `_bookdown.yml`, add the name of the `Rmd` file in the branch under `rmd_files`. Try your best to put the file name under the right tag. The class website should now be updated and show the content from the rmd file you just added to `_bookdown.yml`.
 <p align="center">
