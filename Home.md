@@ -8,3 +8,4 @@ Packages that can be installed using install.packages:
 - rticles
 - ggplot2
 - vcd
+- gridExtra
