@@ -7,3 +7,4 @@ Packages that can be installed using install.packages:
 - rmarkdown
 - rticles
 - ggplot2
+- vcd
