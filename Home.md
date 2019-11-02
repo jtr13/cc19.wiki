@@ -16,3 +16,5 @@ Packages that can be installed using install.packages:
 - tidyquant
 - forecast
 - tseries
+- choroplethr
+- plotly
