@@ -13,3 +13,6 @@ Packages that can be installed using install.packages:
 - rgdal
 - leaflet
 - tmap
+- tidyquant
+- forecast
+- tseries
