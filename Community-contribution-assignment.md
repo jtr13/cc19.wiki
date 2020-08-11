@@ -34,6 +34,6 @@ You must submit your assignment twice: once on CourseWorks (so it can be graded)
 
 1. CourseWorks submission: submit your work as an .Rmd and rendered .html file, just as with problem sets. If your work does not lend itself to that format, then create a short .Rmd file that explains what you did, and includes links to any relevant files, such as slides, etc. which you can post on your GitHub repo (or anywhere else online.)
 
-2. GitHub submission: this is now a separate assignment: Community Contribution GitHub submission
+2. GitHub submission: this is now a separate assignment: [Community contribution GitHub submission](https://github.com/jtr13/cc19/wiki/Community-contribution-GitHub-submission)
 
-(Note on edav.info vs. the class bookdown repo: edav.info is specifically for material that is useful to students for completing problem sets for this course, while the class repo will be much wider in scope. For the sake of simplicity, please make all contributions to the class repo. Later on we can sort out whether some are also appropriate for edav.info).
+(Note on [edav.info](https://edav.info) vs. the class bookdown repo: [edav.info](https://edav.info) is specifically for material that is useful to students for completing problem sets for this course, while the class repo will be much wider in scope. For the sake of simplicity, please make all contributions to the class repo. Later on we can sort out whether some are also appropriate for [edav.info](https://edav.info)).
